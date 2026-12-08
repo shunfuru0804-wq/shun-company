@@ -1,0 +1,20 @@
+{
+  "source": "apify/instagram-profile-scraper（path \"/\"、query username、ログインなし・公開データのみ）",
+  "fetchedAt": "2026-12-07",
+  "note": "SHUNのOK済み（1回1〜2ドル以内）。13アカウントを1件ずつ取得。保存はアカウント名・フォロワー数・ビジネスか・最新投稿日・プロフィール文の要点のみ（本名・連絡先・顔写真・外部リンクは残さない）。プロフィール文の要点はリサが要約。",
+  "profiles": [
+    {"username": "tr00777", "followersCount": 13, "isBusinessAccount": false, "latestPostDate": "2026-12-05", "bioSummary": "体を大きくする記録用。職業タグは消防士・救急救命士"},
+    {"username": "h_ken_ft", "followersCount": 27, "isBusinessAccount": false, "latestPostDate": "2026-11-24", "bioSummary": "自称「サボりがちトレーニー」。朝トレしたりしなかったり。映画とごはんが好き"},
+    {"username": "m.pov.jp", "followersCount": 351, "isBusinessAccount": false, "latestPostDate": "2026-12-03", "bioSummary": "会社員の日常POV。筋トレ記録と資格の勉強の両立を投稿。既婚"},
+    {"username": "banana.7010", "followersCount": 268, "isBusinessAccount": false, "latestPostDate": "2026-11-30", "bioSummary": "車の投稿が多い個人。冗談まじりの自己紹介（役職表記あり）。既婚"},
+    {"username": "sora_rise", "followersCount": 2391, "isBusinessAccount": false, "latestPostDate": "2026-12-06", "bioSummary": "「三日坊主だった男」が継続のリアルを発信。12月頃に美容室を開業予定と記載"},
+    {"username": "eri_tore.diet_", "followersCount": 76, "isBusinessAccount": true, "latestPostDate": "2026-12-07", "bioSummary": "ダイエット3回失敗の元三日坊主が、初心者向けに痩せ方・マインドを発信（88kg→74kg）"},
+    {"username": "mutyo_fit", "followersCount": 112, "isBusinessAccount": false, "latestPostDate": "2026-12-07", "bioSummary": "週2〜3回の会社員トレーニーとして続け方を毎日発信。サプリのリンク集あり"},
+    {"username": "akitoingrid", "followersCount": 0, "isBusinessAccount": false, "latestPostDate": "2026-12-07", "bioSummary": "三日坊主あるあるのキャラクター動画。外部アプリへの誘導リンクあり"},
+    {"username": "osaki.diet29", "followersCount": 10254, "isBusinessAccount": false, "latestPostDate": "2026-11-30", "bioSummary": "産後ダイエットから筋トレにはまった主婦。アフィリエイト参加"},
+    {"username": "suika_diet", "followersCount": 426, "isBusinessAccount": false, "latestPostDate": "2026-11-21", "bioSummary": "50代女性のダイエット記録"},
+    {"username": "tetsuya.tjm", "followersCount": 1347, "isBusinessAccount": false, "latestPostDate": "2026-12-06", "bioSummary": "プロフィール文なし。最近は祭り・飲食の投稿が中心"},
+    {"username": "uemura_yukiyosi", "followersCount": 1218, "isBusinessAccount": false, "latestPostDate": "2026-11-30", "bioSummary": "1970年生まれ。犬と格闘技の趣味の投稿"},
+    {"username": "kge_orge", "followersCount": 71536, "isBusinessAccount": true, "latestPostDate": "2026-12-07", "bioSummary": "筋トレ解説動画の発信者。商品紹介あり"}
+  ]
+}

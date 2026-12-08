@@ -1,0 +1,368 @@
+{
+  "_provider": "pixabay",
+  "collage1": [
+    {
+      "keyword": "gym",
+      "id": 254154,
+      "page": "https://pixabay.com/videos/id-254154/",
+      "thumb": "https://cdn.pixabay.com/video/2025/01/23/254154_large.jpg",
+      "author": "jullianworkout",
+      "duration": 9,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/01/23/254154_large.mp4"
+    },
+    {
+      "keyword": "gym",
+      "id": 254194,
+      "page": "https://pixabay.com/videos/id-254194/",
+      "thumb": "https://cdn.pixabay.com/video/2025/01/23/254194_large.jpg",
+      "author": "jullianworkout",
+      "duration": 25,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/01/23/254194_large.mp4"
+    },
+    {
+      "keyword": "gym workout",
+      "id": 215088,
+      "page": "https://pixabay.com/videos/id-215088/",
+      "thumb": "https://cdn.pixabay.com/video/2024/06/03/215088_medium.jpg",
+      "author": "u_mv4esujzr4",
+      "duration": 18,
+      "width": 1080,
+      "height": 2049,
+      "file": "https://cdn.pixabay.com/video/2024/06/03/215088_medium.mp4"
+    }
+  ],
+  "collage2": [
+    {
+      "keyword": "study desk",
+      "id": 363706,
+      "page": "https://pixabay.com/videos/id-363706/",
+      "thumb": "https://cdn.pixabay.com/video/2026/07/13/363706_small.jpg",
+      "author": "Turning_Pages",
+      "duration": 10,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2026/07/13/363706_small.mp4"
+    },
+    {
+      "keyword": "study desk",
+      "id": 310791,
+      "page": "https://pixabay.com/videos/id-310791/",
+      "thumb": "https://cdn.pixabay.com/video/2025/10/19/310791_medium.jpg",
+      "author": "Suraajm20",
+      "duration": 6,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/10/19/310791_medium.mp4"
+    }
+  ],
+  "collage3": [
+    {
+      "keyword": "typing laptop",
+      "id": 180776,
+      "page": "https://pixabay.com/videos/id-180776/",
+      "thumb": "https://cdn.pixabay.com/video/2023/09/15/180776-865216724_small.jpg",
+      "author": "Darioguzben",
+      "duration": 13,
+      "width": 1080,
+      "height": 2048,
+      "file": "https://cdn.pixabay.com/video/2023/09/15/180776-865216724_small.mp4"
+    },
+    {
+      "keyword": "typing laptop",
+      "id": 348499,
+      "page": "https://pixabay.com/videos/id-348499/",
+      "thumb": "https://cdn.pixabay.com/video/2026/04/23/348499_small.jpg",
+      "author": "doktorkleinmusic",
+      "duration": 15,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2026/04/23/348499_small.mp4"
+    }
+  ],
+  "collage4": [
+    {
+      "keyword": "mountain landscape",
+      "id": 254787,
+      "page": "https://pixabay.com/videos/id-254787/",
+      "thumb": "https://cdn.pixabay.com/video/2025/01/26/254787_small.jpg",
+      "author": "nirjharbasakuet",
+      "duration": 12,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/01/26/254787_small.mp4"
+    },
+    {
+      "keyword": "mountain landscape",
+      "id": 160101,
+      "page": "https://pixabay.com/videos/id-160101/",
+      "thumb": "https://cdn.pixabay.com/video/2023/04/23/160101-820383000_large.jpg",
+      "author": "Sarjunkumar01",
+      "duration": 9,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2023/04/23/160101-820383000_large.mp4"
+    },
+    {
+      "keyword": "nature travel",
+      "id": 266987,
+      "page": "https://pixabay.com/videos/id-266987/",
+      "thumb": "https://cdn.pixabay.com/video/2025/03/23/266987_small.jpg",
+      "author": "46031972",
+      "duration": 30,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/03/23/266987_small.mp4"
+    }
+  ],
+  "scene2": [
+    {
+      "keyword": "gym workout",
+      "id": 254154,
+      "page": "https://pixabay.com/videos/id-254154/",
+      "thumb": "https://cdn.pixabay.com/video/2025/01/23/254154_large.jpg",
+      "author": "jullianworkout",
+      "duration": 9,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/01/23/254154_large.mp4"
+    },
+    {
+      "keyword": "gym workout",
+      "id": 254194,
+      "page": "https://pixabay.com/videos/id-254194/",
+      "thumb": "https://cdn.pixabay.com/video/2025/01/23/254194_large.jpg",
+      "author": "jullianworkout",
+      "duration": 25,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/01/23/254194_large.mp4"
+    },
+    {
+      "keyword": "running feet",
+      "id": 206294,
+      "page": "https://pixabay.com/videos/id-206294/",
+      "thumb": "https://cdn.pixabay.com/video/2024/03/31/206294_large.jpg",
+      "author": "Shravan1991",
+      "duration": 15,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2024/03/31/206294_large.mp4"
+    }
+  ],
+  "scene3": [
+    {
+      "keyword": "man training gym",
+      "id": 242193,
+      "page": "https://pixabay.com/videos/id-242193/",
+      "thumb": "https://cdn.pixabay.com/video/2024/11/19/242193_small.jpg",
+      "author": "47169006",
+      "duration": 8,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2024/11/19/242193_small.mp4"
+    },
+    {
+      "keyword": "man training gym",
+      "id": 285443,
+      "page": "https://pixabay.com/videos/id-285443/",
+      "thumb": "https://cdn.pixabay.com/video/2025/06/12/285443_small.jpg",
+      "author": "farhanhans",
+      "duration": 24,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/06/12/285443_small.mp4"
+    }
+  ],
+  "scene4": [
+    {
+      "keyword": "study desk",
+      "id": 363706,
+      "page": "https://pixabay.com/videos/id-363706/",
+      "thumb": "https://cdn.pixabay.com/video/2026/07/13/363706_small.jpg",
+      "author": "Turning_Pages",
+      "duration": 10,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2026/07/13/363706_small.mp4"
+    },
+    {
+      "keyword": "study desk",
+      "id": 310791,
+      "page": "https://pixabay.com/videos/id-310791/",
+      "thumb": "https://cdn.pixabay.com/video/2025/10/19/310791_medium.jpg",
+      "author": "Suraajm20",
+      "duration": 6,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/10/19/310791_medium.mp4"
+    },
+    {
+      "keyword": "reading book",
+      "id": 261978,
+      "page": "https://pixabay.com/videos/id-261978/",
+      "thumb": "https://cdn.pixabay.com/video/2025/03/02/261978_large.jpg",
+      "author": "AbdulWahab_092",
+      "duration": 27,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/03/02/261978_large.mp4"
+    }
+  ],
+  "scene5": [
+    {
+      "keyword": "（scene5の検索が0本のため、scene2の候補1番を流用）",
+      "id": 254154,
+      "page": "https://pixabay.com/videos/id-254154/",
+      "thumb": "https://cdn.pixabay.com/video/2025/01/23/254154_large.jpg",
+      "author": "jullianworkout",
+      "duration": 9,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/01/23/254154_large.mp4"
+    }
+  ],
+  "scene6": [
+    {
+      "keyword": "man working laptop",
+      "id": 346879,
+      "page": "https://pixabay.com/videos/id-346879/",
+      "thumb": "https://cdn.pixabay.com/video/2026/04/16/346879_small.jpg",
+      "author": "doktorkleinmusic",
+      "duration": 10,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2026/04/16/346879_small.mp4"
+    },
+    {
+      "keyword": "man working laptop",
+      "id": 379540,
+      "page": "https://pixabay.com/videos/id-379540/",
+      "thumb": "https://cdn.pixabay.com/video/2026/09/28/379540_small.jpg",
+      "author": "doktorkleinmusic",
+      "duration": 15,
+      "width": 1080,
+      "height": 1931,
+      "file": "https://cdn.pixabay.com/video/2026/09/28/379540_small.mp4"
+    },
+    {
+      "keyword": "online business",
+      "id": 233382,
+      "page": "https://pixabay.com/videos/id-233382/",
+      "thumb": "https://cdn.pixabay.com/video/2024/09/26/233382_small.jpg",
+      "author": "Yasir1120",
+      "duration": 16,
+      "width": 1080,
+      "height": 2048,
+      "file": "https://cdn.pixabay.com/video/2024/09/26/233382_small.mp4"
+    }
+  ],
+  "scene7": [
+    {
+      "keyword": "airport walking",
+      "id": 202753,
+      "page": "https://pixabay.com/videos/id-202753/",
+      "thumb": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_large.jpg",
+      "author": "Matthias_Groeneveld",
+      "duration": 26,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2024/03/03/202753-918944243_large.mp4"
+    },
+    {
+      "keyword": "airport walking",
+      "id": 149452,
+      "page": "https://pixabay.com/videos/id-149452/",
+      "thumb": "https://cdn.pixabay.com/video/2023/02/05/149452-797188970_large.jpg",
+      "author": "Matthias_Groeneveld",
+      "duration": 48,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2023/02/05/149452-797188970_large.mp4"
+    },
+    {
+      "keyword": "airplane window",
+      "id": 180279,
+      "page": "https://pixabay.com/videos/id-180279/",
+      "thumb": "https://cdn.pixabay.com/video/2023/09/12/180279-863744530_small.jpg",
+      "author": "JoshuaWoroniecki",
+      "duration": 10,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2023/09/12/180279-863744530_small.mp4"
+    }
+  ],
+  "scene8": [
+    {
+      "keyword": "foreign city street",
+      "id": 136554,
+      "page": "https://pixabay.com/videos/id-136554/",
+      "thumb": "https://cdn.pixabay.com/video/2022/10/26/136554-764417387_large.jpg",
+      "author": "UreñaFilms",
+      "duration": 12,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2022/10/26/136554-764417387_large.mp4"
+    },
+    {
+      "keyword": "local market",
+      "id": 281640,
+      "page": "https://pixabay.com/videos/id-281640/",
+      "thumb": "https://cdn.pixabay.com/video/2025/05/25/281640_small.jpg",
+      "author": "Kanenori",
+      "duration": 31,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2025/05/25/281640_small.mp4"
+    },
+    {
+      "keyword": "local market",
+      "id": 177315,
+      "page": "https://pixabay.com/videos/id-177315/",
+      "thumb": "https://cdn.pixabay.com/video/2023/08/23/177315-857365376_small.jpg",
+      "author": "Kanenori",
+      "duration": 9,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2023/08/23/177315-857365376_small.mp4"
+    }
+  ],
+  "scene9": [
+    {
+      "keyword": "sunrise running",
+      "id": 199107,
+      "page": "https://pixabay.com/videos/id-199107/",
+      "thumb": "https://cdn.pixabay.com/video/2024/02/03/199107-909564723_large.jpg",
+      "author": "Matthias_Groeneveld",
+      "duration": 37,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2024/02/03/199107-909564723_large.mp4"
+    },
+    {
+      "keyword": "sunrise running",
+      "id": 137093,
+      "page": "https://pixabay.com/videos/id-137093/",
+      "thumb": "https://cdn.pixabay.com/video/2022/10/30/137093-766326079_large.jpg",
+      "author": "nikivo1992",
+      "duration": 10,
+      "width": 1080,
+      "height": 1920,
+      "file": "https://cdn.pixabay.com/video/2022/10/30/137093-766326079_large.mp4"
+    },
+    {
+      "keyword": "morning city",
+      "id": 337053,
+      "page": "https://pixabay.com/videos/id-337053/",
+      "thumb": "https://cdn.pixabay.com/video/2026/02/27/337053_small.jpg",
+      "author": "doktorkleinmusic",
+      "duration": 26,
+      "width": 1080,
+      "height": 1926,
+      "file": "https://cdn.pixabay.com/video/2026/02/27/337053_small.mp4"
+    }
+  ]
+}

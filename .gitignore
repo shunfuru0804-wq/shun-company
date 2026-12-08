@@ -1,0 +1,33 @@
+# 動画ファイルは大きいのでGitHubに上げない（パソコンの中だけに置く）
+video/**/*.mp4
+video/**/*.mov
+video/**/*.MOV
+video/**/*.m4a
+video/**/*.wav
+video/**/*.mp3
+video/**/*.jpg
+video/**/*.png
+!video/**/.gitkeep
+
+# Remotionの依存パッケージと書き出し
+motion/node_modules/
+motion/out/
+
+# パソコン専用の設定（Windowsの通知など）。クラウドでは動かないのでGitHubに上げない
+.claude/settings.local.json
+
+# Remotionの素材（動画・音声）と文字起こしエンジン
+motion/public/*.mp4
+motion/public/*.mov
+motion/public/*.MOV
+motion/public/*.wav
+motion/whisper.cpp/
+# IdealLifeReelの素材（切り抜き・音声・B-roll）。出典の記録（candidates.md）だけはGitHubに上げる
+motion/public/assets/**/*.mp4
+motion/public/assets/**/*.webm
+motion/public/assets/**/*.wav
+motion/public/assets/**/*.jpg
+motion/public/assets/**/*.png
+
+# 取り込み済みの追加パック（本体と重複。整理するまでGitHubに上げない）
+/shun-company_*/

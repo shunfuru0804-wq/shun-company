@@ -1,0 +1,160 @@
+{
+  "title": "20代男の理想の生き方はこれでしょ",
+  "backgroundZoom": false,
+  "audio": {
+    "src": "assets/talk/audio.wav",
+    "startSec": 0
+  },
+  "cutout": {
+    "src": "assets/cutout/talk.webm",
+    "startSec": 0,
+    "outlineBaked": true
+  },
+  "bgm": null,
+  "scenes": [
+    {
+      "text": "僕にとって、20代男の理想の生き方は",
+      "durationSec": 2.75,
+      "background": {
+        "type": "collage",
+        "items": [
+          {
+            "type": "image",
+            "src": "assets/broll/collage1.jpg"
+          },
+          {
+            "type": "image",
+            "src": "assets/broll/collage2.jpg"
+          },
+          {
+            "type": "image",
+            "src": "assets/broll/collage3.jpg"
+          },
+          {
+            "type": "image",
+            "src": "assets/broll/collage4.jpg"
+          }
+        ]
+      },
+      "cutout": {
+        "position": "center"
+      }
+    },
+    {
+      "text": "筋トレやランニング、クリーンな食事で",
+      "durationSec": 3.0,
+      "background": {
+        "type": "image",
+        "src": "assets/broll/scene2.jpg"
+      },
+      "cutout": {
+        "position": "topRight"
+      }
+    },
+    {
+      "text": "大会に出ずとも、理想の体を作る",
+      "durationSec": 3.05,
+      "background": {
+        "type": "image",
+        "src": "assets/broll/scene3.jpg"
+      },
+      "cutout": {
+        "position": "topLeft"
+      }
+    },
+    {
+      "text": "他の時間は、\n自分の興味を持った分野を学び続ける",
+      "durationSec": 4.75,
+      "background": {
+        "type": "image",
+        "src": "assets/broll/scene4.jpg"
+      },
+      "cutout": {
+        "position": "topCenter"
+      }
+    },
+    {
+      "text": "体と専門性、成果を出す力",
+      "durationSec": 3.2,
+      "background": {
+        "type": "image",
+        "src": "assets/broll/scene5.jpg"
+      },
+      "cutout": {
+        "position": "centerRight"
+      }
+    },
+    {
+      "text": "それを武器に、自分の市場価値を上げて\nお金を稼ぐ",
+      "durationSec": 4.2,
+      "background": {
+        "type": "image",
+        "src": "assets/broll/scene6.jpg"
+      },
+      "cutout": {
+        "position": "topRight"
+      }
+    },
+    {
+      "text": "世界中を旅して",
+      "durationSec": 1.3,
+      "background": {
+        "type": "image",
+        "src": "assets/broll/scene7.jpg"
+      },
+      "cutout": {
+        "position": "centerRight"
+      }
+    },
+    {
+      "text": "新しい価値観や文化に触れながら",
+      "durationSec": 2.65,
+      "background": {
+        "type": "image",
+        "src": "assets/broll/scene8.jpg"
+      },
+      "cutout": {
+        "position": "topCenter"
+      }
+    },
+    {
+      "text": "今まで関わってきた\n多くの方々に恩返しをする",
+      "durationSec": 3.6,
+      "background": {
+        "type": "image",
+        "src": "assets/broll/scene9.jpg"
+      },
+      "cutout": {
+        "position": "rightCenter"
+      }
+    },
+    {
+      "text": "こんな生き方が僕はかっこいいと思う",
+      "durationSec": 2.9,
+      "background": {
+        "type": "collage",
+        "items": [
+          {
+            "type": "image",
+            "src": "assets/broll/collage1.jpg"
+          },
+          {
+            "type": "image",
+            "src": "assets/broll/collage2.jpg"
+          },
+          {
+            "type": "image",
+            "src": "assets/broll/collage3.jpg"
+          },
+          {
+            "type": "image",
+            "src": "assets/broll/collage4.jpg"
+          }
+        ]
+      },
+      "cutout": {
+        "position": "center"
+      }
+    }
+  ]
+}

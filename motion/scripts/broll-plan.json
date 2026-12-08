@@ -1,0 +1,17 @@
+{
+  "_説明": "背景（B-roll）の枠と検索キーワード。collage1〜4は冒頭と締めの4分割、sceneNはN番目のシーン。キーワードを変えたら search をやり直す",
+  "slots": [
+    { "id": "collage1", "meaning": "ジム", "keywords": ["gym", "gym workout"] },
+    { "id": "collage2", "meaning": "勉強机", "keywords": ["study desk", "studying notes"] },
+    { "id": "collage3", "meaning": "PC作業", "keywords": ["laptop work", "typing laptop"] },
+    { "id": "collage4", "meaning": "海外・自然", "keywords": ["mountain landscape", "nature travel"] },
+    { "id": "scene2", "meaning": "筋トレ・ランニング・クリーンな食事", "keywords": ["gym workout", "running feet", "healthy meal"] },
+    { "id": "scene3", "meaning": "大会に出ずとも、理想の体を作る", "keywords": ["man training gym", "physique"] },
+    { "id": "scene4", "meaning": "興味を持ったことに学び続ける", "keywords": ["study desk", "reading book"] },
+    { "id": "scene5", "meaning": "身体と専門性、成果を出す力", "keywords": ["personal trainer coaching", "working laptop"] },
+    { "id": "scene6", "meaning": "市場価値を上げてお金を稼ぐ", "keywords": ["man working laptop", "online business"] },
+    { "id": "scene7", "meaning": "世界中を旅して", "keywords": ["airport walking", "airplane window"] },
+    { "id": "scene8", "meaning": "新しい価値観や文化に触れる", "keywords": ["foreign city street", "local market"] },
+    { "id": "scene9", "meaning": "関わってきた方に恩返し", "keywords": ["sunrise running", "morning city"] }
+  ]
+}
