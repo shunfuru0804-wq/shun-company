@@ -52,5 +52,6 @@
 
 - 2026-12-08 社長室：新しい社員アリト（arito。YouTubeの動画分析と編集の型づくり）の指示書を作成。アナはInstagram、アリトはYouTubeと分担を決め、アナの指示書、viral-research、戦略会議、CLAUDE.mdに反映
 - 2026-12-08 社長室：edit-format に SKILL.md がなく読み込まれていなかったため作成（型の一覧：語りリール基本型、トレーニング記録型）
+- 2026-12-08 社長室：会社フォルダをGitHub（shunfuru0804-wq/shun-company、Private）につないで最初のpush。追加パックのフォルダは整理まで除外
 
 ## 過去分（週ごとの3行サマリー）
